@@ -15,11 +15,13 @@ const refreshToken = async (req, res) => {
       });
     }
 
+    const isProd = process.env.NODE_ENV === "production";
+
     // Set New Access Token Cookie
     res.cookie("accessToken", result.accessToken, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+      secure: isProd,
+      sameSite: isProd ? "none" : "lax",
       maxAge: 15 * 60 * 1000, // 15 Minutes
     });
 

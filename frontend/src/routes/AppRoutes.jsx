@@ -1,7 +1,7 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import { useEffect } from "react";
 
-import Team from "../pages/Team/Team";
+import Team from "../pages/team/Team";
 import Login from "../pages/Login/Login";
 import Dashboard from "../pages/Dashboard/Dashboard";
 import ProjectDetails from "../pages/ProjectDetails/ProjectDetails";

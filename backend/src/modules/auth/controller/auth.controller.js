@@ -8,19 +8,21 @@ const login = async (req, res) => {
       return res.status(401).json(result);
     }
 
+    const isProd = process.env.NODE_ENV === "production";
+
     // Access Token Cookie set
     res.cookie("accessToken", result.accessToken, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+      secure: isProd,
+      sameSite: isProd ? "none" : "lax",
       maxAge: 15 * 60 * 1000, 
     });
 
     // Refresh Token Cookie
     res.cookie("refreshToken", result.refreshToken, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+      secure: isProd,
+      sameSite: isProd ? "none" : "lax",
       maxAge: 7 * 24 * 60 * 60 * 1000, 
     });
 

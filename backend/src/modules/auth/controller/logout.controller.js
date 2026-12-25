@@ -11,18 +11,20 @@ const logout = async (req, res) => {
       });
     }
 
+    const isProd = process.env.NODE_ENV === "production";
+
     // Clear Access Token Cookie
     res.clearCookie("accessToken", {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+      secure: isProd,
+      sameSite: isProd ? "none" : "lax",
     });
 
     // Clear Refresh Token Cookie
     res.clearCookie("refreshToken", {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "lax",
+      secure: isProd,
+      sameSite: isProd ? "none" : "lax",
     });
 
     return res.status(200).json({
