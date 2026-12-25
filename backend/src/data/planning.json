@@ -1,0 +1,395 @@
+{
+  "projects": [
+    {
+      "_id": "6a57db9b45b1ea1da540d374",
+      "projectId": "PRJ1784142747544",
+      "projectName": "Frontend Project",
+      "client": null,
+      "assignedEmployees": [
+        {
+          "_id": "6a57cb13d1918d1fa7ac66d8",
+          "fullName": "Test Employee",
+          "email": "employee@company.com",
+          "role": "employee",
+          "designation": ""
+        },
+        {
+          "_id": "6a57295b9de142b463a11c15",
+          "fullName": "Navikant Singh",
+          "email": "navi@example.com",
+          "role": "employee",
+          "designation": "Senior Software Engineer"
+        }
+      ],
+      "milestones": [
+        {
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a65a116f84ffa854d8fbbc7",
+          "name": "tesing......",
+          "description": "testing....",
+          "isCompleted": false,
+          "milestoneId": "MLS-1785045270219-531",
+          "sprints": []
+        }
+      ],
+      "updatedAt": "2026-07-26T05:54:30.252Z"
+    },
+    {
+      "_id": "6a60a0279d50b2cfb8f97695",
+      "projectId": "PRJ1784717351132",
+      "projectName": "EMPS Frontend",
+      "client": {
+        "_id": "6a67185797cfb5076854f607",
+        "name": "Pratima",
+        "companyName": "Reliance Ltd.",
+        "email": "",
+        "phone": ""
+      },
+      "assignedEmployees": [
+        {
+          "_id": "6a5cc22163ff02d744b59436",
+          "fullName": "Gourav Singh",
+          "email": "gourav@gmail.com",
+          "role": "employee",
+          "designation": "Na"
+        },
+        {
+          "_id": "6a609f659d50b2cfb8f97694",
+          "fullName": "Vishal Singh",
+          "email": "vishals@gmail.com",
+          "role": "employee",
+          "designation": "junier "
+        }
+      ],
+      "milestones": [
+        {
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a678bdb3b09a2cd728cb4a1",
+          "name": "NNANANAN",
+          "description": "NANANAANNANA",
+          "isCompleted": false,
+          "createdAt": "2026-07-27T08:35:36.121Z",
+          "updatedAt": "2026-07-27T08:35:36.121Z",
+          "milestoneId": "MLS-1785170907737-824",
+          "sprints": []
+        },
+        {
+          "milestoneId": "MLS-1785141684511",
+          "name": "M1",
+          "description": "Registration form",
+          "isCompleted": false,
+          "startDate": null,
+          "targetDate": null,
+          "sprints": [
+            {
+              "sprintId": "SPT-1785142419223",
+              "name": "Sprint 1",
+              "description": "",
+              "requirements": "Registration Form",
+              "assignTo": "",
+              "startDate": "2026-07-29T00:00:00.000Z",
+              "endDate": "2026-07-31T00:00:00.000Z",
+              "status": "Planning",
+              "tasks": [],
+              "_id": "6a671c9397cfb5076854f622",
+              "createdAt": "2026-07-27T08:53:39.250Z",
+              "updatedAt": "2026-07-27T08:53:39.250Z"
+            },
+            {
+              "sprintId": "SPT-1785142779196",
+              "name": "Sprint 1",
+              "description": "",
+              "requirements": "Registration Form",
+              "assignTo": "",
+              "startDate": "2026-07-29T00:00:00.000Z",
+              "endDate": "2026-07-31T00:00:00.000Z",
+              "status": "Planning",
+              "tasks": [
+                {
+                  "taskId": "TSK-1785142828209",
+                  "title": "Registration",
+                  "description": "Reg...",
+                  "assignee": null,
+                  "priority": "Medium",
+                  "status": "To Do",
+                  "startDate": null,
+                  "dueDate": "2026-02-25T00:00:00.000Z",
+                  "estimatedEffort": "8 hrs",
+                  "tags": [
+                    "Client dependent"
+                  ],
+                  "comments": [],
+                  "activities": [
+                    {
+                      "text": "Task created",
+                      "time": "02:30 pm",
+                      "_id": "6a671e2c97cfb5076854f64b",
+                      "createdAt": "2026-07-27T09:00:28.810Z"
+                    }
+                  ],
+                  "_id": "6a671e2c97cfb5076854f64a",
+                  "createdAt": "2026-07-27T09:00:28.816Z",
+                  "updatedAt": "2026-07-27T09:00:28.816Z"
+                },
+                {
+                  "taskId": "TSK-1785143196121",
+                  "title": "Registration",
+                  "description": "Reg......",
+                  "assignee": null,
+                  "priority": "High",
+                  "status": "In Progress",
+                  "startDate": "2026-07-27T00:00:00.000Z",
+                  "dueDate": "2026-07-31T00:00:00.000Z",
+                  "estimatedEffort": "8 hrs",
+                  "tags": [
+                    "Client dependent"
+                  ],
+                  "comments": [],
+                  "activities": [
+                    {
+                      "text": "Task created",
+                      "time": "02:36 pm",
+                      "_id": "6a671f9c97cfb5076854f66c",
+                      "createdAt": "2026-07-27T09:06:36.122Z"
+                    }
+                  ],
+                  "_id": "6a671f9c97cfb5076854f66b",
+                  "createdAt": "2026-07-27T09:06:36.127Z",
+                  "updatedAt": "2026-07-27T09:09:09.332Z"
+                }
+              ],
+              "_id": "6a671dfb97cfb5076854f63f",
+              "createdAt": "2026-07-27T08:59:39.200Z",
+              "updatedAt": "2026-07-27T09:09:09.332Z"
+            }
+          ],
+          "_id": "6a6719b497cfb5076854f610",
+          "createdAt": "2026-07-27T08:41:24.588Z",
+          "updatedAt": "2026-07-27T09:09:09.332Z"
+        },
+        {
+          "milestoneId": "MLS-1785141773989",
+          "name": "M3",
+          "description": "Login",
+          "isCompleted": false,
+          "startDate": null,
+          "targetDate": null,
+          "sprints": [
+            {
+              "sprintId": "SPT-1785142869740",
+              "name": "Sprint 1",
+              "description": "",
+              "requirements": "",
+              "assignTo": "",
+              "startDate": null,
+              "endDate": null,
+              "status": "Planning",
+              "tasks": [],
+              "_id": "6a671e5597cfb5076854f65a",
+              "createdAt": "2026-07-27T09:01:09.748Z",
+              "updatedAt": "2026-07-27T09:01:09.748Z"
+            }
+          ],
+          "_id": "6a671a0d97cfb5076854f615",
+          "createdAt": "2026-07-27T08:42:53.991Z",
+          "updatedAt": "2026-07-27T09:01:09.748Z"
+        }
+      ],
+      "updatedAt": "2026-07-27T16:48:27.858Z"
+    },
+    {
+      "_id": "6a5aecf3e0158803f25ad720",
+      "projectId": "PRJ1784343795441",
+      "projectName": "Fitness website",
+      "client": {
+        "_id": "6a678c423b09a2cd728cb4de",
+        "name": "Mohit",
+        "companyName": "Josh Technology",
+        "email": "",
+        "phone": ""
+      },
+      "assignedEmployees": [
+        {
+          "_id": "6a57295b9de142b463a11c15",
+          "fullName": "Navikant Singh",
+          "email": "navi@example.com",
+          "role": "employee",
+          "designation": "Senior Software Engineer"
+        },
+        {
+          "_id": "6a5aeaa2e0158803f25ad71f",
+          "fullName": "Aman",
+          "email": "aman@gmail.com",
+          "role": "employee",
+          "designation": "developer"
+        }
+      ],
+      "milestones": [
+        {
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a678c433b09a2cd728cb4e0",
+          "name": "na",
+          "description": "na",
+          "isCompleted": false,
+          "createdAt": "2026-07-27T16:50:10.267Z",
+          "updatedAt": "2026-07-27T16:50:10.267Z",
+          "milestoneId": "MLS-1785171011285-299",
+          "sprints": []
+        }
+      ],
+      "updatedAt": "2026-07-27T16:50:11.301Z"
+    },
+    {
+      "_id": "6a59f23b17d22655578909f7",
+      "projectId": "PRJ1784279611329",
+      "projectName": "E-commerce website",
+      "client": null,
+      "assignedEmployees": [
+        {
+          "_id": "6a57295b9de142b463a11c15",
+          "fullName": "Navikant Singh",
+          "email": "navi@example.com",
+          "role": "employee",
+          "designation": "Senior Software Engineer"
+        },
+        {
+          "_id": "6a57cb13d1918d1fa7ac66d8",
+          "fullName": "Test Employee",
+          "email": "employee@company.com",
+          "role": "employee",
+          "designation": ""
+        }
+      ],
+      "milestones": [
+        {
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a65b088f84ffa854d8fbbf0",
+          "name": "na",
+          "description": "na",
+          "isCompleted": false,
+          "milestoneId": "MLS-1785049224170-259",
+          "sprints": []
+        }
+      ],
+      "updatedAt": "2026-07-26T07:00:24.181Z"
+    },
+    {
+      "_id": "6a5dcc94ce378153212ce1ff",
+      "projectId": "PRJ1784532116841",
+      "projectName": "Health",
+      "client": null,
+      "assignedEmployees": [
+        {
+          "_id": "6a57295b9de142b463a11c15",
+          "fullName": "Navikant Singh",
+          "email": "navi@example.com",
+          "role": "employee",
+          "designation": "Senior Software Engineer"
+        },
+        {
+          "_id": "6a5a0fa4e228c4f63388a503",
+          "fullName": "Raj Anand",
+          "email": "raj@gmail.com",
+          "role": "employee",
+          "designation": "Tester"
+        }
+      ],
+      "milestones": [
+        {
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a678be63b09a2cd728cb4bb",
+          "name": "na",
+          "description": "na",
+          "isCompleted": false,
+          "milestoneId": "MLS-1785170918011-218",
+          "sprints": []
+        }
+      ],
+      "updatedAt": "2026-07-27T16:48:38.024Z"
+    },
+    {
+      "_id": "6a5cb39f63ff02d744b59433",
+      "projectId": "PRJ1784460191138",
+      "projectName": "Finteck",
+      "client": null,
+      "assignedEmployees": [
+        {
+          "_id": "6a57295b9de142b463a11c15",
+          "fullName": "Navikant Singh",
+          "email": "navi@example.com",
+          "role": "employee",
+          "designation": "Senior Software Engineer"
+        },
+        {
+          "_id": "6a5cb16c63ff02d744b59432",
+          "fullName": "Rishab Ku",
+          "email": "ris@gmail.com",
+          "role": "employee",
+          "designation": "devel"
+        }
+      ],
+      "milestones": [
+        {
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a678bea3b09a2cd728cb4cc",
+          "name": "Na",
+          "description": "na",
+          "isCompleted": false,
+          "milestoneId": "MLS-1785170922039-240",
+          "sprints": []
+        }
+      ],
+      "updatedAt": "2026-07-27T16:48:42.054Z"
+    },
+    {
+      "_id": "6a76cdc82638b622762b352b",
+      "projectId": "PRJ1786170824535",
+      "projectName": "Health Project",
+      "client": "xyz",
+      "assignedEmployees": [
+        {
+          "_id": "6a57295b9de142b463a11c15",
+          "fullName": "Navikant Singh",
+          "email": "navi@example.com",
+          "role": "employee",
+          "designation": "Senior Software Engineer"
+        },
+        {
+          "_id": "6a5aeaa2e0158803f25ad71f",
+          "fullName": "Aman",
+          "email": "aman@gmail.com",
+          "role": "employee",
+          "designation": "developer"
+        },
+        {
+          "_id": "6a5a0fa4e228c4f63388a503",
+          "fullName": "Raj Anand",
+          "email": "raj@gmail.com",
+          "role": "employee",
+          "designation": "Tester"
+        }
+      ],
+      "milestones": [
+        {
+          "name": "na",
+          "description": "na",
+          "isCompleted": false,
+          "startDate": null,
+          "targetDate": null,
+          "_id": "6a76cdc82638b622762b352c",
+          "milestoneId": "MLS-1786170824668-687",
+          "sprints": [],
+          "createdAt": "2026-08-08T06:33:44.716Z",
+          "updatedAt": "2026-08-08T06:33:44.716Z"
+        }
+      ],
+      "updatedAt": "2026-08-08T06:34:47.567Z"
+    }
+  ]
+}
