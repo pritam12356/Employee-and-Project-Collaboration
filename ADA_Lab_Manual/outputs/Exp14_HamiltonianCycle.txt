@@ -1,3 +1,0 @@
-Enter number of vertices: Enter adjacency matrix (5x5):
-
-Hamiltonian Cycle exists: 0 -> 1 -> 2 -> 4 -> 3 -> 0

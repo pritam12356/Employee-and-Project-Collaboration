@@ -1,4 +1,0 @@
-Input: [10, 9, 2, 5, 3, 7, 101, 18]
-Length of LIS: 4
-Input: [0, 1, 0, 3, 2, 3]
-Length of LIS: 4

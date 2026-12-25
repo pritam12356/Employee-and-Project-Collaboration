@@ -1,6 +1,0 @@
-Enter number of vertices: Enter number of edges: Enter edges (u v) using 0-based vertex indices:
-
---- Vertex Cover Results ---
-Exact Minimum Vertex Cover (Brute Force) : [1, 2, 4] (size = 3)
-2-Approximation Vertex Cover (Greedy)    : [0, 1, 2, 3, 4, 5] (size = 6)
-Approximation Ratio (approx / exact)     : 2.00

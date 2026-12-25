@@ -1,8 +1,0 @@
-Enter text string: Enter pattern string: 
-LPS Array: [0, 0, 1, 2]
-Matches found:
-  Pattern found at index 0
-  Pattern found at index 10
-  Pattern found at index 15
-Total matches     : 3
-Total comparisons : 22

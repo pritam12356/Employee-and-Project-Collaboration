@@ -1,9 +1,0 @@
-Enter number of elements (keep n <= 22 for quick demo): Enter integers (positive or negative allowed):
-Enter target sum: 
---- NP-Complete Demonstration ---
-Total possible subsets (2^n) : 64
-Subsets checked              : 10
-Decision search time         : 0.1112 ms
-Answer: YES, a subset exists.
-Witness / Certificate        : [3, 12]
-Certificate verified in O(n) : true (5.90 us)

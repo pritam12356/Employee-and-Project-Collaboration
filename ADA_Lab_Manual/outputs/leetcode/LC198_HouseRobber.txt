@@ -1,4 +1,0 @@
-Houses: [1, 2, 3, 1]
-Maximum amount robbed: 4
-Houses: [2, 7, 9, 3, 1]
-Maximum amount robbed: 12
