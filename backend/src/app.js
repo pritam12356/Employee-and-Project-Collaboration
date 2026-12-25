@@ -33,7 +33,14 @@ app.use(
 app.use(express.json());
 app.use(cookieParser());
 
-// Health Check Endpoint for Render
+// Root & Health Check Endpoints for Render
+app.get("/", (req, res) => {
+  return res.status(200).json({
+    success: true,
+    message: "EPMS Backend API is running",
+  });
+});
+
 app.get("/health", (req, res) => {
   return res.status(200).json({ status: "ok" });
 });

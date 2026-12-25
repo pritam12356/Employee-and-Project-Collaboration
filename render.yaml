@@ -27,7 +27,7 @@ services:
       - key: ADMIN_PASSWORD
         sync: false
       - key: CLIENT_URL
-        sync: false
+        value: https://epms-frontend-7ps9.onrender.com
 
   - type: web
     name: epms-frontend
@@ -37,7 +37,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        sync: false
+        value: https://epms-backend-omt6.onrender.com/api/v1
     routes:
       - type: rewrite
         source: /*
