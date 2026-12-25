@@ -1,0 +1,8 @@
+n = 1 -> Distinct N-Queens solutions: 1
+n = 2 -> Distinct N-Queens solutions: 0
+n = 3 -> Distinct N-Queens solutions: 0
+n = 4 -> Distinct N-Queens solutions: 2
+n = 5 -> Distinct N-Queens solutions: 10
+n = 6 -> Distinct N-Queens solutions: 4
+n = 7 -> Distinct N-Queens solutions: 40
+n = 8 -> Distinct N-Queens solutions: 92

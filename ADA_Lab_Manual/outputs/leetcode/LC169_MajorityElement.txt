@@ -1,0 +1,4 @@
+Input: [3, 2, 3]
+Majority Element: 3
+Input: [2, 2, 1, 1, 1, 2, 2]
+Majority Element: 2

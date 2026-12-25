@@ -1,0 +1,4 @@
+Coins: [1, 2, 5], Amount: 11
+Minimum coins required: 3
+Coins: [2], Amount: 3
+Minimum coins required: -1

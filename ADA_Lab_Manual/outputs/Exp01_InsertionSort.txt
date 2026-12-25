@@ -1,0 +1,14 @@
+Enter number of elements: Enter elements one by one:
+Original array: 64 34 25 12 22 11 90 
+Sorted array:   11 12 22 25 34 64 90 
+Comparisons made: 16
+Shifts (swaps) made: 14
+
+--- Best / Average / Worst Case Analysis ---
+n      | BestComp   BestShft | AvgComp    AvgShft  | WorstComp  WorstShft
+-------------------------------------------------------------------------
+10     | 9          0        | 27         20       | 45         45      
+20     | 19         0        | 113        97       | 190        190     
+30     | 29         0        | 240        214      | 435        435     
+40     | 39         0        | 412        376      | 780        780     
+50     | 49         0        | 634        589      | 1225       1225    

@@ -1,0 +1,4 @@
+Input: [1, 5, 11, 5]
+Can partition into equal subsets? true
+Input: [1, 2, 3, 5]
+Can partition into equal subsets? false

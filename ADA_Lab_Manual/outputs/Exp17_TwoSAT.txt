@@ -1,0 +1,15 @@
+Enter number of boolean variables (n): Enter number of 2-SAT clauses (m): Enter clauses as pairs of literals (e.g., 1 -2 means x1 OR ~x2):
+
+Implication Graph Edges:
+  x1 -> x3
+  ~x1 -> x2
+  ~x1 -> ~x3
+  x2 -> ~x3
+  ~x2 -> x1
+  x3 -> ~x2
+  x3 -> x1
+  ~x3 -> ~x1
+
+--- Result ---
+The 2-SAT formula is SATISFIABLE.
+Valid Assignment: x1=true, x2=false, x3=true

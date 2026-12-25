@@ -1,0 +1,7 @@
+Enter size of sorted array: Enter 10 elements in sorted order:
+Enter element to search: 
+--- Search Results ---
+Standard Binary Search index : 1 (comparisons: 2)
+First occurrence index       : 1
+Last occurrence index        : 3
+Total occurrences            : 3

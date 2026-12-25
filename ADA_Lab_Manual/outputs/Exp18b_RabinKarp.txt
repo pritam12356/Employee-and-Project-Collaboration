@@ -1,0 +1,8 @@
+Enter text string: Enter pattern string: 
+Pattern hash (mod 101): 13
+Matches found:
+  Pattern found at index 0
+  Pattern found at index 10
+  Pattern found at index 15
+Total matches : 3
+Spurious hits : 0

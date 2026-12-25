@@ -1,0 +1,3 @@
+Word "ABCCED" exists: true
+Word "SEE"    exists: true
+Word "ABCB"   exists: false

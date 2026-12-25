@@ -1,0 +1,10 @@
+Enter number of items: Enter profit and weight of item 1: Enter profit and weight of item 2: Enter profit and weight of item 3: Enter profit and weight of item 4: Enter knapsack capacity: 
+Items sorted by Profit/Weight ratio:
+Item   Profit     Weight     Ratio      Taken       
+----------------------------------------------------
+I1     60.00      10.00      6.00       100.00%     
+I2     100.00     20.00      5.00       100.00%     
+I3     120.00     30.00      4.00       66.67%
+I4     50.00      25.00      2.00       0.00%       
+
+Maximum total profit = 240.00
